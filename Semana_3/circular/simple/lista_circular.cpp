@@ -29,7 +29,7 @@ public:
         cabeza = nullptr;
     }
 
-    // inserta un nuevo amigo al final de la lista
+    // inserta un nuevo elemento al final de la lista
     // el ultimo nodo siempre apunta a la cabeza para mantener el ciclo
     void insertar(string nombre, int edad) {
         Nodo* nuevo = new Nodo(nombre, edad);

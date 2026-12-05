@@ -105,7 +105,7 @@ public:
             archivo << "    nodo" << i << " [label=\"{"
                     << actual->carnet << " | "
                     << actual->nombre << " | "
-                    << actual->edad << " meses"
+                    << actual->edad << " años"
                     << "}\"];" << endl;
             actual = actual->siguiente;
             i++;
@@ -137,7 +137,7 @@ public:
         cout << "--- De inicio a fin ---" << endl;
         Nodo* actual = cabeza;
         while (actual != nullptr) {
-            cout << "[" << actual->carnet << "] " << actual->nombre << ", " << actual->edad << " meses" << endl;
+            cout << "[" << actual->carnet << "] " << actual->nombre << ", " << actual->edad << " años" << endl;
             actual = actual->siguiente;
         }
     }
@@ -172,7 +172,7 @@ int main() {
             int edad;
             cout << "Nombre: ";
             cin >> nombre;
-            cout << "Edad (meses): ";
+            cout << "Edad (años): ";
             cin >> edad;
             cout << "Carnet: ";
             cin >> carnet;
